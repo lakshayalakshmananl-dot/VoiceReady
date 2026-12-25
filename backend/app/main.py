@@ -1,4 +1,6 @@
+
 from fastapi import FastAPI, UploadFile, File, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 
 from app.transcribe import transcribe_audio
 from app.metrics import calculate_metrics
@@ -10,6 +12,18 @@ app = FastAPI(
     title="VoiceReady API",
     description="AI-powered interview preparation platform",
     version="1.0.0"
+)
+
+# Allow React frontend to communicate with FastAPI
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173"
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 

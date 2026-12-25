@@ -1,0 +1,21 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #070817;
+  --text: #FFFFFF;
+  --secondary: #C5C8E0;
+
+  --purple: #9D7BFF;
+  --blue: #5B8CFF;
+  --cyan: #22D3EE;
+  --green: #3DF5B5;
+  --lime: #D4FF3F;
+
+  --glass: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.14);
+
+  --heading-font: 'Bricolage Grotesque', sans-serif;
+  --body-font: 'Inter', sans-serif;
+  --mono-font: 'IBM Plex Mono', monospace;
+}
